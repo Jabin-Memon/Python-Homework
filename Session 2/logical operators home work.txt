@@ -1,0 +1,28 @@
+a = 5  
+b = 10  
+c = 15
+1) result = not (a > 3 and b < 15) or (c == 15 and not b > 10)
+2) result = (a > b and c != 10) or not (b <= 3 and a < 10)
+3) result = not (a + b == 15 and c - a == 6) or (b > 5 and c < 15)
+
+
+1) result = not (a > 3 and b < 15) or (c == 15 and not b > 10)
+  result = not (true and true) or (true and true)
+  result = not (true) or (true)
+  result = false or true
+  result = true
+
+2) result = (a > b and c != 10) or not (b <= 3 and a < 10)
+   result = (false and true) or not (false and true)
+   result = (false) or not (false)
+   result = false or true
+   result = true
+
+3) result = not (a + b == 15 and c - a == 6) or (b > 5 and c < 15)
+   result = not (true and false) or (true and false)
+   result = not(false) or false
+   result = true or false
+   result = true
+
+
+
